@@ -3,7 +3,7 @@ public class Invoice {
     public Decimal amount;
 
     public void printDetails() {
-        System.debug(invoiceNumber + '-' + amount);
+        System.debug(invoiceNumber + '-' + amount+' - K Company');
     }
 }
 
